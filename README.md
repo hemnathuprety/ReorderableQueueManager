@@ -129,7 +129,3 @@ These strategies significantly improve performance, especially when users reorde
 * Database persistence is required for restoring queue order after app restarts
 
 ---
-
-## License
-
-No license has been specified yet. Add an appropriate license if the project is intended for open-source distribution.
